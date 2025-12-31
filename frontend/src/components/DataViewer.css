@@ -1,0 +1,143 @@
+.data-viewer {
+  max-width: 1200px;
+}
+
+.viewer-header {
+  margin-bottom: 20px;
+}
+
+.viewer-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 4px 0;
+}
+
+.viewer-header p {
+  font-size: 12px;
+  color: #6c757d;
+  margin: 0;
+}
+
+.search-bar {
+  margin-bottom: 16px;
+}
+
+.filter-input {
+  width: 100%;
+  padding: 8px 12px;
+  font-size: 12px;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #1a1a1a;
+}
+
+.filter-input:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.1);
+}
+
+.data-table {
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.data-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.data-table thead {
+  background-color: #f8f9fa;
+}
+
+.data-table th {
+  padding: 10px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #6c757d;
+  text-align: left;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.data-table td {
+  padding: 10px 12px;
+  font-size: 12px;
+  color: #1a1a1a;
+  border-bottom: 1px solid #f8f9fa;
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.id-cell {
+  width: 60px;
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', monospace;
+  color: #6c757d;
+}
+
+.text-cell {
+  max-width: 600px;
+  line-height: 1.5;
+}
+
+.length-cell {
+  width: 80px;
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', monospace;
+  color: #6c757d;
+  text-align: right;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.pagination-btn {
+  background-color: #ffffff;
+  color: #0d6efd;
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid #dee2e6;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.pagination-btn:hover:not(:disabled) {
+  background-color: #f8f9fa;
+  border-color: #0d6efd;
+}
+
+.pagination-btn:disabled {
+  color: #6c757d;
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.page-info {
+  font-size: 12px;
+  color: #6c757d;
+}
+
+.loading {
+  text-align: center;
+  padding: 48px;
+  color: #6c757d;
+  font-size: 12px;
+}

@@ -116,3 +116,11 @@ Based on the article and implementation:
 - Model: all-MiniLM-L6-v2
 - Vector dimension: 384
 - Distance metrics: L2 (FAISS), COSINE (Qdrant)
+
+---
+
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Related reading: [Is RAG still relevant?](https://aianytime.net/blog/rag-is-not-dead)
